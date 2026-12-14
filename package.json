@@ -1,0 +1,36 @@
+{
+  "name": "synthid-c2pa-inspector",
+  "version": "1.0.0",
+  "description": "Zero-dependency local CLI & library to inspect C2PA Content Credentials, IPTC AI tags, EXIF/XMP/GPS metadata, and AI generator provenance across PNG, JPEG, WebP, and MP4 — plus controlled Google Verify AI SynthID benchmarks.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://synthidcleaner.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vikyhuhu/synthid-c2pa-inspector.git"
+  },
+  "bin": {
+    "synthid-inspect": "./bin/synthid-inspect.mjs"
+  },
+  "exports": {
+    ".": "./src/inspector.js",
+    "./stripper": "./src/stripper.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "synthid",
+    "c2pa",
+    "content-credentials",
+    "gemini-watermark",
+    "nano-banana",
+    "veo-watermark",
+    "ai-metadata",
+    "exif-remover",
+    "provenance"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
