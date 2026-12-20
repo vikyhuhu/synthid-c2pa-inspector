@@ -8,6 +8,9 @@ Zero-dependency Node.js CLI and library to **inspect and losslessly strip C2PA C
 > - Nano Banana & Pro Sparkle Cleaner: [Nano Banana Watermark Remover](https://synthidcleaner.com/nano-banana-watermark-remover/)
 > - Google Veo 3 & Veo 2 Video Cleaner: [Veo Watermark Remover](https://synthidcleaner.com/veo-watermark-remover/)
 > - Dedicated Metadata Guide: [AI Metadata & C2PA Remover](https://synthidcleaner.com/ai-metadata-remover/)
+- Published Verify AI Test Records & CSV: [SynthID Removal Benchmarks](https://synthidcleaner.com/benchmarks/)
+- Pay-Once Comparison: [RemoveSynthID.io Alternatives](https://synthidcleaner.com/removesynthid-alternative/)
+- Chrome Extension (100% Offline Local Cleaner): [Chrome Web Store](https://chromewebstore.google.com/detail/synthidcleaner-%E2%80%94-gemini-n/ogjfnlpkmggpggjmpcdjodchdjkdcbmf)
 
 ---
 
@@ -18,6 +21,8 @@ Most "AI watermark removers" blur together three completely different layers:
 1. **Visible corner marks** (Gemini / Nano Banana sparkle, Veo corner wordmark)
 2. **Container metadata** (`C2PA` JUMBF/`caBX` manifests, `IPTC DigitalSourceType`, `EXIF`, `XMP`, `GPS`)
 3. **Invisible pixel & audio SynthID** embedded by Google DeepMind
+
+> **Late-2026 note on Google Gemini's "Media Watermark" toggle**: Turning off Gemini's visible Media Watermark setting only hides the *visible* corner sparkle on eligible new generations. It does not clean previously downloaded files, and Google still embeds invisible pixel-level SynthID with no official off switch.
 
 This open-source toolkit gives developers a **transparent, offline, deterministic** way to inspect and strip Layer 2 without re-compressing pixels, plus reproducible benchmark findings on what actually fails vs. passes against Google's own Verify AI detector for Layer 3 (see [`BENCHMARK.md`](./BENCHMARK.md)).
 
@@ -88,6 +93,19 @@ Full table and methodology in [`BENCHMARK.md`](./BENCHMARK.md):
 *Results vary by file and detectors evolve continuously. Always verify important files independently in Google Gemini Verify AI.*
 
 ---
+
+---
+
+## 2026 Pay-Once SynthID Services Snapshot (Public Terms Verified Dec 20, 2026)
+
+Full first-party same-day positive-control test records and downloadable CSV are published at [synthidcleaner.com/benchmarks/](https://synthidcleaner.com/benchmarks/) (*small first-party sample `n = 4`; results describe tested files on the recorded dates and do not establish a universal pass rate across all files or future detector updates*).
+
+| Service | Free Local / No-Login | Effective Cost / Full Image (Entry One-Time Pack) | Video & Audio SynthID | Retention / Privacy (Public Terms) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[SynthIDCleaner](https://synthidcleaner.com/)** ([Alternatives breakdown](https://synthidcleaner.com/removesynthid-alternative/)) | Unlimited offline local cleaner & C2PA checker + 1 free Deep Image / 5s Video | `$0.14/img` (`$6.99 / 50 cr`, `$0.07/img` in 5+ batches; active pack offers on `/pricing/`) | Images, Veo Video (up to 30s), Audio (up to 180s) | Offline local + ephemeral GPU memory processing; 7-day refund |
+| **SynthIDX** | Login required (100 free cr = 1 full image) | `$0.345/img` first order (`$6.90 / 20 imgs`), `$0.495/img` repeat (`$9.90 / 20 imgs`) | Images only (`llms.txt`: does not clean video or audio) | Stored up to 30 days; results published as public unauthenticated links |
+| **RemoveSynthID.com** | 1 image/day | `$0.20/img` (`$3 / 15 cr`, `$0.10/img` batch) | Video charged at 12 cr/sec | Cloud processing |
+| **Delete SynthID** | Google login required (3 free images) | `$1.50–$2.00/img` (`$2 / 1 img`, `$15 / 10 imgs`) | Images only | Stored in Cloudflare R2 with no automatic deletion schedule |
 
 ## Run Tests
 
