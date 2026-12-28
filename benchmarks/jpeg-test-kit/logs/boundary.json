@@ -1,0 +1,70 @@
+[
+  {
+    "test": "chromium-no-exif",
+    "filename": "no-exif-clean.jpg",
+    "action": "Download Clean JPG (lossless)",
+    "bytes": 3189,
+    "before": "1ce1242a59a064e9b26ecc97068128a4620752fce82828e879c0dc6be23949a6",
+    "after": "1ce1242a59a064e9b26ecc97068128a4620752fce82828e879c0dc6be23949a6",
+    "sameRGB": true,
+    "exifBefore": 0,
+    "exifAfter": 0,
+    "details": [
+      "None found",
+      "None found",
+      "Binary scan report · 0 B → 0 B metadata"
+    ]
+  },
+  {
+    "test": "chromium-ordered",
+    "filename": "synthidcleaner-batch-100.zip",
+    "action": "Download 100 images · Free ZIP",
+    "count": 100,
+    "skipped": "chart-101.jpg",
+    "message": "101 selected · 100 ready · 0 failed · Skipped 1. chart-101.jpg — Choose up to 100 images. Add audio or video separately.",
+    "afterDownloadNotice": []
+  },
+  {
+    "test": "chromium-reversed",
+    "filename": "synthidcleaner-batch-100.zip",
+    "action": "Download 100 images · Free ZIP",
+    "count": 100,
+    "skipped": "chart-001.jpg",
+    "message": "101 selected · 100 ready · 0 failed · Skipped 1. chart-001.jpg — Choose up to 100 images. Add audio or video separately.",
+    "afterDownloadNotice": []
+  },
+  {
+    "test": "webkit-no-exif",
+    "filename": "no-exif-clean.jpg",
+    "action": "Download Clean JPG (lossless)",
+    "bytes": 3189,
+    "before": "1ce1242a59a064e9b26ecc97068128a4620752fce82828e879c0dc6be23949a6",
+    "after": "1ce1242a59a064e9b26ecc97068128a4620752fce82828e879c0dc6be23949a6",
+    "sameRGB": true,
+    "exifBefore": 0,
+    "exifAfter": 0,
+    "details": [
+      "None found",
+      "None found",
+      "Binary scan report · 0 B → 0 B metadata"
+    ]
+  },
+  {
+    "test": "webkit-ordered",
+    "filename": "synthidcleaner-batch-100.zip",
+    "action": "Download 100 images · Free ZIP",
+    "count": 100,
+    "skipped": "chart-101.jpg",
+    "message": "101 selected · 100 ready · 0 failed · Skipped 1. chart-101.jpg — Choose up to 100 images. Add audio or video separately.",
+    "afterDownloadNotice": []
+  },
+  {
+    "test": "webkit-reversed",
+    "filename": "synthidcleaner-batch-100.zip",
+    "action": "Download 100 images · Free ZIP",
+    "count": 100,
+    "skipped": "chart-001.jpg",
+    "message": "101 selected · 100 ready · 0 failed · Skipped 1. chart-001.jpg — Choose up to 100 images. Add audio or video separately.",
+    "afterDownloadNotice": []
+  }
+]

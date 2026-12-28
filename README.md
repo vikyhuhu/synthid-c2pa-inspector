@@ -79,6 +79,10 @@ if (stripped) await fs.writeFile("photo-clean.png", stripped);
 
 ---
 
+## Offline JPEG privacy test
+
+[Reproduce the 100-photo test](benchmarks/jpeg-test-kit/) with synthetic JPEGs, a reference ZIP, per-file checksums and a Python verifier. The test covers EXIF removal and decoded RGB equality in the SynthIDCleaner browser tool. It does not evaluate this CLI or watermark detection.
+
 ## Summary of Controlled Google Verify AI Benchmark
 
 Full table and methodology in [`BENCHMARK.md`](./BENCHMARK.md):
