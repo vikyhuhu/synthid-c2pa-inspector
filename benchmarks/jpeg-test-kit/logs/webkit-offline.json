@@ -1,0 +1,31 @@
+{
+  "engine": "webkit",
+  "mode": "offline",
+  "version": "27.2",
+  "playwright": "1.65.1",
+  "route": "/ai-metadata-remover/",
+  "count": 100,
+  "assets": {
+    "/ai-metadata-remover/index.html": "7b8be7ae8825aaf73ee21cc896a0c2ee333041c83322605c6785e1647dc519a5",
+    "/assets/main.css": "b93b7093b1fd9deac882c5c77e41f3da1fe89595e39ca2a3ff50191f8bde4946",
+    "/favicon-48x48.png": "378cce8b127a5048f77a7925335904566d422841bb306b7644a8ff1b62e767ff",
+    "/sample-photo.jpg": "b36beaec61aeccc1d403e8052cac0f88231e8c622d58b184dcf1e2a6eb1ff213",
+    "/assets/app.js": "088efd726f5327028d4afe62ff5c14d1e41aaf8816143aa642014d95a0285d4b"
+  },
+  "mockedGuest": false,
+  "loadBlockedHosts": [
+    "fonts.googleapis.com",
+    "local",
+    "local",
+    "local"
+  ],
+  "localBlobRoutes": 102,
+  "localDataRoutes": 0,
+  "attempts": [],
+  "sockets": 0,
+  "afterDownloadMs": 1500,
+  "navigatorOnline": false,
+  "action": "Download 100 images · Free ZIP",
+  "filename": "synthidcleaner-batch-100.zip",
+  "zipSHA256": "a197ef5eacd8d105cc85eed1af3db427ada6eaa2b8ce2caa35eed19fc3a7c0da"
+}
